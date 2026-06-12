@@ -65,6 +65,7 @@ I am currently working on a healthcare readmission prediction project and planni
 > SQL Server · Python · Power BI
 
 End-to-end ride-booking analytics solution for a ride-hailing dataset. Built SQL views to run booking-lifecycle funnel analysis and cancellation root-cause analysis, performed customer and vehicle-type segmentation across ride distance and ratings, and delivered a 5-page Power BI dashboard with a live cancellation-rate KPI for operational monitoring.
+
 [View Repository →](https://github.com/Ankurr-01/Uber-Operations-Analytics-Dashboard)
 
 ---
