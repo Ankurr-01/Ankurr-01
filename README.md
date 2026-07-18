@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Ankur 👋</h1>
 
 <p align="center">
-  <b>Data Analyst</b> · SQL · Python · Power BI · Excel<br/>
-  Turning raw data into decisions that matter.<br/>
+  <b>Data Analyst | Business Analyst</b><br> · SQL · Python · Power BI · Tableau · Machine Learning<br/>
+  Asking better questions. Finding better answers with data.
 </p>
 
 <p align="center">
@@ -21,66 +21,93 @@
 
 ---
 
-## About Me
+# 👨‍💻 About Me
 
-I'm a Data Analyst based in **Delhi, India**, with hands-on experience in **SQL, Python, Power BI, and Excel** — building the pipelines, dashboards, and reports that operations teams actually rely on. I've worked across MIS reporting, operational analytics, and end-to-end data workflows — delivering measurable impact at both analytics role and a freelance engagement.
+I'm a **Data Analyst/Business Analyst** based in **Delhi NCR, India**, passionate about solving business problems through analytics, visualization, and machine learning.
 
-I work best when the problem is messy and the stakes are real: owning the full pipeline from raw data to business recommendation, not just building charts.
+I enjoy working across the complete analytics lifecycle—from data cleaning and exploratory analysis to predictive modeling, interactive dashboards, and business reporting. My projects focus on transforming complex datasets into meaningful insights that support data-driven decision-making.
 
-I am currently working on a healthcare readmission prediction project and planning to post content on LinkedIn about my learning ,finding,Business & analytical thinking and much more. 
-
-
+I'm continuously expanding my analytics portfolio while sharing project learnings, business insights, and data storytelling.
 
 ---
 
-## Tech Stack
+# 🛠️ Tech Stack
 
-**Databases & Query**
-
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-
-**Data Analysis**
+### Programming & Databases
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**BI & Visualization**
+### Data Analytics
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+
+### Business Intelligence
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
 
-**NLP & Other**
+### Tools
 
-![VADER](https://img.shields.io/badge/VADER%20NLP-3776AB?style=flat&logo=python&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat&logo=googlesheets&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
 ---
 
-## Featured Projects
+# 🚀 Featured Projects
 
-### 🚕 Uber-Operations-Analytics-Dashboard
-> SQL Server · Python · Power BI
+## 💰 Financial Operations Analytics
 
-End-to-end ride-booking analytics solution for a ride-hailing dataset. Built SQL views to run booking-lifecycle funnel analysis and cancellation root-cause analysis, performed customer and vehicle-type segmentation across ride distance and ratings, and delivered a 5-page Power BI dashboard with a live cancellation-rate KPI for operational monitoring.
+> **Python • Machine Learning • Time Series Forecasting**
 
-[View Repository →](https://github.com/Ankurr-01/Uber-Operations-Analytics-Dashboard)
+Developed an end-to-end financial analytics solution to forecast revenue, predict customer churn, evaluate profitability, and analyze Customer Lifetime Value (CLV). Applied time series forecasting, predictive modeling, cohort analysis, RFM segmentation, and customer analytics to generate actionable business insights and support strategic decision-making.
 
----
-
-### 📉 EV Sales Analysis India Market
-> Python · Tableau · MS Excel
-
-Performed exploratory data analysis on India's EV sales data using distribution, outlier, and time-series trend analysis — identified state-wise and vehicle-category adoption patterns through cross-tabulation heatmaps. Delivered an interactive Tableau dashboard with a state-wise adoption map and category-level breakdowns.
-
-[View Repository →](https://github.com/Ankurr-01/EV-Sales-Analysis-India-Market)
+🔗 [View Repository →](https://github.com/Ankurr-01/Financial-Operations-Analytics)
 
 ---
 
-## Let's Connect
+## 🏥 Healthcare Readmission Prediction
 
-If you're hiring a detail-oriented analyst who can own a problem from raw data to boardroom-ready insight — I'd love to chat.
+> **Python • Machine Learning • Predictive Analytics**
 
-📧 [ankurm2310@gmail.com](mailto:ankurm2310@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/ankur-mahesh)
+Built an end-to-end healthcare analytics solution to identify patients at high risk of hospital readmission. Performed data preprocessing, exploratory data analysis, feature engineering, predictive modeling, model evaluation, and patient risk stratification to support proactive healthcare interventions and improve clinical decision-making.
+
+🔗 [View Repository →](https://github.com/Ankurr-01/Healthcare-Readmission-Prediction)
+
+---
+
+## 🚕 Uber Ride Operations Analytics
+
+> **SQL • Power BI • Excel**
+
+Built an end-to-end ride operations analytics solution by transforming **103K+** Uber booking records into actionable business insights. Used SQL to analyze booking trends, customer behavior, revenue, vehicle performance, and cancellation patterns, then developed an interactive Power BI dashboard to monitor operational KPIs and support business decision-making.
+
+🔗 [View Repository →](https://github.com/Ankurr-01/Uber-Operations-Analytics-Dashboard)
+
+---
+
+# 🌱 Currently Exploring
+
+- Advanced SQL & Query Optimization
+- Machine Learning for Business Analytics
+- Time Series Forecasting
+- Data Storytelling & Dashboard Design
+- Building end-to-end analytics case studies
+
+---
+
+# 📫 Let's Connect
+
+If you're interested in discussing **Data Analytics, Business Intelligence, Machine Learning, or collaboration opportunities**, feel free to connect.
+
+📧 **Email:**  ankurm2310@gmail.com
+
+💼 **LinkedIn:**  https://www.linkedin.com/in/ankur-mahesh
+
+🐙 **GitHub:**  https://github.com/Ankurr-01
